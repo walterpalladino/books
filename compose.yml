@@ -1,0 +1,11 @@
+services:
+  mongodb:
+    image: mongo:8
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: demo
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"

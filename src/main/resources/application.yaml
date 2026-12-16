@@ -1,0 +1,35 @@
+spring:
+  web:
+    error:
+      include-stacktrace: always
+
+  application:
+    name: books
+
+  mongodb:
+    uri: mongodb://localhost:27017/demo
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
+    redis:
+      host: localhost
+      port: 6379
+
+  cache:
+    type: redis
+    redis:
+      time-to-live: 10m
+      cache-null-values: false
+
+
+app:
+  seed:
+    books: false
+
+logging:
+  level:
+    org.springframework.cache: TRACE
+    com.mongo_redis.books.BookService: DEBUG
+    com.mongo_redis.books.BookTemplateSearchService: DEBUG
